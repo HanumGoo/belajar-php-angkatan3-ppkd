@@ -6,8 +6,12 @@ if ($nama === "2") {
     echo "wrong";
 }
 echo "<br>";
-$score = 64;
-if ($score >= 90) {
+$score = -1;
+if ($score > 100) {
+    echo "kelebihan bos";
+} else if ($score < 0) {
+    echo "kekurangan bos";
+} else if ($score >= 90) {
     echo "big success";
 } else if ($score >= 80) {
     echo "success";
