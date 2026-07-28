@@ -5,15 +5,15 @@ if (isset($_POST['kirim'])) {
     $secondNumber = (float) $_POST['number2'];
     $thirdNumber = (float) $_POST['number3'];
 
-    // $theBiggest = numberBiggestCheck($firstNumber, $secondNumber, $thirdNumber);
-
-    if ($firstNumber >= $secondNumber && $firstNumber >= $thirdNumber) {
-        echo "the biggest is the first Number : $firstNumber";
-    } else if ($secondNumber >= $firstNumber && $secondNumber >= $thirdNumber) {
-        echo "the biggest is the second Number : $secondNumber";
-    } else {
-        echo "the biggest is the third Number : $thirdNumber";
-    }
+    $theBiggest = numberBiggestCheck($firstNumber, $secondNumber, $thirdNumber);
+    echo "the biggest number $theBiggest";
+    // if ($firstNumber >= $secondNumber && $firstNumber >= $thirdNumber) {
+    //     echo "the biggest is the first Number : $firstNumber";
+    // } else if ($secondNumber >= $firstNumber && $secondNumber >= $thirdNumber) {
+    //     echo "the biggest is the second Number : $secondNumber";
+    // } else {
+    //     echo "the biggest is the third Number : $thirdNumber";
+    // }
 
 
 
