@@ -28,4 +28,42 @@ $toObj = (object) $mytestingArray;
 echo "<br>";
 var_dump($toObj);
 
-?>
+
+class Car
+{
+    public $model;
+    public $color;
+    public function __construct(string $Model, string $Color)
+    {
+        $this->model = $Model;
+        $this->color = $Color;
+    }
+}
+
+$Kijang = new Car("Kijang", "Biru");
+echo $Kijang->model;
+echo $Kijang->color;
+
+
+$colors = array("red", "green", "blue", "yellow");
+
+foreach ($colors as &$x) {
+    if ($x == "blue")
+        $x = "pink";
+}
+
+var_dump($colors);
+
+$dateTest = date("l");
+$dateNow = date("l, d/m/y");
+
+echo "today is $dateTest";
+echo "today is $dateNow(full format)"
+
+
+
+
+
+
+
+    ?>
